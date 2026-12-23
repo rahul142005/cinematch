@@ -1,0 +1,29 @@
+=== Top 5 movies ===
+                   title             genres  rating
+The Shawshank Redemption              Drama     9.3
+           The Godfather        Crime|Drama     9.2
+         The Dark Knight Action|Crime|Drama     9.0
+            Pulp Fiction        Crime|Drama     8.9
+            Forrest Gump      Drama|Romance     8.8
+
+=== Sci-Fi movies ===
+             title  rating
+         Inception     8.8
+        The Matrix     8.7
+      Interstellar     8.7
+      The Prestige     8.5
+Back to the Future     8.5
+ Avengers: Endgame     8.4
+Mad Max: Fury Road     8.1
+
+=== Because you liked Inception ===
+                   title  similarity  rating
+              The Matrix    0.666667     8.7
+       Avengers: Endgame    0.500000     8.4
+      Mad Max: Fury Road    0.500000     8.1
+              Fight Club    0.250000     8.8
+The Silence of the Lambs    0.250000     8.6
+
+Last search: recommend: Inception | searches stored: 2
+Undo -> recommend: Inception | now at: genre: Sci-Fi
+Charts saved.
